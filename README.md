@@ -1,8 +1,8 @@
 
-# :star_of_david: T'Shuvah Yisrael
+# :star_of_david: Beit T'Shuvah
 
 ## :place_of_worship: [__Home__](index.html)
-[Live Site](https://yeshuati.com)
+[Live Site](https://tshuvah.org)
 
 Upcoming Portions & Festivals Rotate Every 4-6 Weeks
 
@@ -87,10 +87,10 @@ graph TD;
 Flow Chart
 ```mermaid
 graph TD;
-    https://yeshuati.com/contact.html-->https://yeshuati.com/success.html;
-    https://yeshuati.com/contact.html-->https://api.web3forms.com/submit;
-    https://yeshuati.com/success.html-->https://yeshuati.com/;
-    https://api.web3forms.com/submit-->https://yeshuati.com/contact.html;
+    https://tshuvah.org/contact.html-->https://tshuvah.org/success.html;
+    https://tshuvah.org/contact.html-->https://api.web3forms.com/submit;
+    https://tshuvah.org/success.html-->https://tshuvah.org/;
+    https://api.web3forms.com/submit-->https://tshuvah.org/contact.html;
 ```
 
 ### 404 Page Refresh
@@ -138,7 +138,7 @@ graph TD;
 <!-- footer
     ================================================== -->
     <div class="column ss-copyright">
-    <span>© Copyright T'shuvah Yisrael 2025</span>
+    <span>© Copyright Beit T'shuvah 2027</span>
     <span>Design by <a href="https://www.styleshout.com/">StyleShout</a></span>
     </div>
 ```
